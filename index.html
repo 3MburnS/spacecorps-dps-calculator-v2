@@ -5,6 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#090e19">
+<link rel="manifest" href="./manifest.webmanifest">
 <title>ORBIT – SpaceCorps Build Lab</title>
 <style>
 :root{--bg:#090e19;--panel:#111a2b;--panel2:#172238;--line:#263650;--text:#edf4ff;--muted:#91a2bc;--cyan:#4de2ed;--blue:#5794ff;--green:#57dfa7}
@@ -214,6 +215,14 @@ try{
   updateShip();calculate();
  }
 }catch(e){}
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .catch(error => console.error("Erreur ORBIT :", error));
+  });
+}
 </script>
 </body>
 </html>
