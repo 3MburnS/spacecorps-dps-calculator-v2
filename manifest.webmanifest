@@ -1,0 +1,13 @@
+
+{
+  "name": "ORBIT – SpaceCorps Build Lab",
+  "short_name": "ORBIT",
+  "description": "Laboratoire d'optimisation de vaisseaux SpaceCorps 2027",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090e19",
+  "theme_color": "#090e19",
+  "lang": "fr"
+}
