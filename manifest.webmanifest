@@ -1,13 +1,17 @@
-
 {
-  "name": "ORBIT – SpaceCorps Build Lab",
-  "short_name": "ORBIT",
-  "description": "Laboratoire d'optimisation de vaisseaux SpaceCorps 2027",
-  "start_url": "./",
+  "id": "./",
+  "name": "SpaceCorps Arsenal Lab",
+  "short_name": "Arsenal Lab",
+  "description": "Calculateur DPS, configurations et optimisation pour SpaceCorps 2027.",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#090e19",
-  "theme_color": "#090e19",
-  "lang": "fr"
+  "orientation": "any",
+  "background_color": "#07111b",
+  "theme_color": "#07111b",
+  "icons": [
+    {"src": "./icons/icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
 }
